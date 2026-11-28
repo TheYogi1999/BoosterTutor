@@ -1940,6 +1940,7 @@ function resolveEnemyCombat() {
 
 function beginNextPlayerTurn45(battle = state.battle) {
   if (!battle || state.battle !== battle || battle.phase === 'complete') return;
+  if (typeof beginHandCleanup110 === 'function' && beginHandCleanup110(battle, () => beginNextPlayerTurn45(battle))) return;
   battle.creatures.forEach(creature => { creature.damage = 0; creature.deathtouchDamage = false; });
   expireTurnEffects(battle);
   battle.enemyCreatures = removeDeadCreatures(battle.enemyCreatures, 'enemy');

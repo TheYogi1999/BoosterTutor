@@ -1,3 +1,11 @@
+## Rounded hand art, seven-card cleanup and unlimited-hand artifacts (v0.110)
+
+Hand cards now clip normal, foil and animated art to the same rounded edge while retaining their outer shadows. Your default maximum hand size is **7 at normal turn cleanup**: extra draws remain legal, and a mandatory visual choice lets you discard exactly the excess before untap/upkeep and the next normal draw. Extra combats do not perform this cleanup. The hand counter shows the current count and limit.
+
+Added **Spellbook** (0 generic mana) and **Thought Vessel** (2 generic mana), with the earliest English paper art from Exodus and Commander 2015. Both remove the maximum only while on your battlefield, even when tapped. Thought Vessel also uses the existing battlefield action window to tap for **1 floating generic mana**, stays in play and untaps normally. Destroying/exiling the last source restores the seven-card cleanup limit. Both are reviewed for boosters, the shop and collection.
+
+Validation: 592 rule tests; seven fitted cleanup layouts, mandatory exact physical selections, controller operation, normal/foil/animated corner clipping, passive source entry/removal, the real Vessel mana action and persistent Immortal-wave cleanup. Details: [HAND_LIMIT.md](HAND_LIMIT.md).
+
 ## Damage forecasts on combat arrows (v0.109)
 
 Attack arrows now show actual projected damage and retaliation from the existing combat dry run. **KO**, **DIES**, returning creatures and lethal incoming totals are labeled explicitly; endangered allied card frames glow red, or amber for returns/unresolved risk. Enemy arrows remain marked **Intent** until blocks are chosen. Poison is shown separately from life damage, including lethal poison and retaliation. Labels scale for readable phone text, sit above the arrow strokes and spread along curves to reduce overlap. The complete arrow layer remains transparent to card clicks and dragging.

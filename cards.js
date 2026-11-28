@@ -6641,6 +6641,52 @@ const BUNDLED_CARDS = [
       "rarity": "common",
       "uri": "https://scryfall.com/card/ltr/95/mirkwood-bats?utm_source=api"
     }
+  },
+  {
+    "id": "33fb104c-f8ca-4da2-8f1f-8fe6f291407e",
+    "name": "Spellbook",
+    "mana_cost": "{0}",
+    "cmc": 0.0,
+    "type_line": "Artifact — Book",
+    "oracle_text": "You have no maximum hand size.",
+    "color_identity": [],
+    "keywords": [],
+    "rarity": "uncommon",
+    "image": "assets/cards/33fb104c-f8ca-4da2-8f1f-8fe6f291407e.jpg",
+    "art": "https://cards.scryfall.io/art_crop/front/3/3/33fb104c-f8ca-4da2-8f1f-8fe6f291407e.jpg?1783946498",
+    "uri": "https://scryfall.com/card/exo/138/spellbook?utm_source=api",
+    "verified": true,
+    "art_print": {
+      "id": "33fb104c-f8ca-4da2-8f1f-8fe6f291407e",
+      "set": "exo",
+      "set_name": "Exodus",
+      "released_at": "1998-06-15",
+      "rarity": "uncommon",
+      "uri": "https://scryfall.com/card/exo/138/spellbook?utm_source=api"
+    }
+  },
+  {
+    "id": "e0cd769e-1aaf-458c-849f-3b6ebc7fd8c5",
+    "name": "Thought Vessel",
+    "mana_cost": "{2}",
+    "cmc": 2.0,
+    "type_line": "Artifact",
+    "oracle_text": "You have no maximum hand size.\n{T}: Add {C}.",
+    "color_identity": [],
+    "keywords": [],
+    "rarity": "common",
+    "image": "assets/cards/e0cd769e-1aaf-458c-849f-3b6ebc7fd8c5.jpg",
+    "art": "https://cards.scryfall.io/art_crop/front/e/0/e0cd769e-1aaf-458c-849f-3b6ebc7fd8c5.jpg?1783938104",
+    "uri": "https://scryfall.com/card/c15/55/thought-vessel?utm_source=api",
+    "verified": true,
+    "art_print": {
+      "id": "e0cd769e-1aaf-458c-849f-3b6ebc7fd8c5",
+      "set": "c15",
+      "set_name": "Commander 2015",
+      "released_at": "2015-11-13",
+      "rarity": "common",
+      "uri": "https://scryfall.com/card/c15/55/thought-vessel?utm_source=api"
+    }
   }
 ];
 const CAMP_TOKEN_CARDS = {
